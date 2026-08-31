@@ -131,54 +131,146 @@ The platform's content must follow these tone rules:
 
 ### Step 4: Content Structure by Page Type
 
-Different page types have different content requirements:
+Different page types have different content requirements. Every section must have 3-5 paragraphs of substantive content — not bullet-point summaries.
 
 #### Tool Pages (tools/*)
 ```
-1. Hero: What this tool does (1 sentence)
-2. How it works: 3-step process
-3. Key metrics: What data you get
-4. Use cases: 2-3 specific scenarios
-5. CTA: Try it now / Learn more
+1. Hero: What this tool does + who it's for (2-3 sentences)
+2. How it works: 3-step process with concrete examples
+3. Key metrics: What data you get, explained in plain language
+4. Use cases: 2-3 specific scenarios with named personas
+5. Pricing: What tier unlocks this tool, what you get
+6. Comparison: How it differs from competitor approaches
+7. CTA: Try it now / Learn more (with link)
 ```
+Each section must be 3-5 paragraphs. Include specific data points, competitor comparisons (e.g., "GoDaddy's GoValue gives one number; Ceche shows 16 dimensions"), and use case examples.
 
 #### Solution Pages (solutions/*)
 ```
-1. Hero: Who this is for (persona name)
-2. Pain points: 3 problems this persona faces
-3. How Ceche helps: Feature → benefit mapping
-4. Results: What outcomes to expect
-5. CTA: Get started / See pricing
+1. Hero: Who this is for + the core problem (2-3 sentences)
+2. Pain points: 3 specific problems with concrete examples
+3. How Ceche helps: Feature → benefit mapping with data
+4. Workflow: Step-by-step how this persona uses the platform
+5. Results: What outcomes to expect, with metrics
+6. Pricing: What tier fits this workflow
+7. CTA: Get started / See pricing (with link)
 ```
+Each persona page must feel different — vary section order, emphasis, and visual treatment. Include workflow examples.
 
 #### Resource Pages (resources/*)
 ```
-1. Title + subtitle
-2. Key takeaways (3-5 bullet points)
-3. Detailed content sections
-4. Related resources (links)
-5. CTA: Subscribe / Download / Contact
+1. Title + subtitle (clear value proposition)
+2. Key takeaways: 3-5 bullet points with substance
+3. Detailed content: 2-3 sections with 3-5 paragraphs each
+4. Data points: Market stats, examples, comparisons
+5. Related resources: Links to 3+ other platform pages
+6. CTA: Read more / Subscribe / Download (with link)
 ```
+Resource pages must be the most content-rich — they're the knowledge layer.
 
 #### Marketplace Pages (marketplace/*)
 ```
-1. What this marketplace section does
-2. How buying/selling works (step by step)
-3. Pricing transparency
-4. Trust signals (escrow, verification)
-5. CTA: Browse / List / Buy
+1. What this marketplace section does (2-3 sentences)
+2. How the process works: step-by-step with specifics
+3. Pricing: Clear fee structure, no hidden costs
+4. Trust signals: Verification, escrow, encryption
+5. Use cases: Who uses this and why
+6. Comparison: How it differs from competitor approaches
+7. CTA: Browse / List / Buy (with link)
+```
+Marketplace pages must build trust — include specific numbers, process details, and competitor differentiation.
+
+#### Legal Pages (legal/*)
+```
+1. Effective date
+2. Clear section headings (numbered)
+3. Full legal language (lawyer-ready)
+4. Specific terms for each feature (reveals, marketplace, subscriptions)
+5. Contact for questions
+```
+Legal pages must be professional and complete — no casual language, no marketing tone.
+
+#### Company Pages (company/*)
+```
+1. Mission / What we do
+2. What we're NOT (positioning)
+3. How we build (transparency)
+4. Team (or "the team" if no bios yet)
+5. Open roles / Apply CTA
 ```
 
-### Step 5: SEO Requirements
+### Step 4b: Content Depth Requirements
 
-Every page must include:
+**Every page must have substantial content.** Minimum requirements:
 
-- **Meta title**: 50-60 characters, includes primary keyword
-- **Meta description**: 150-160 characters, compelling copy with CTA
-- **H1**: One per page, includes primary keyword
-- **H2/H3**: Section headers with secondary keywords
-- **Internal links**: Minimum 2 links to other pages in the platform
-- **Alt text**: For all images (descriptive, keyword-rich)
+| Element | Minimum | Target |
+|---------|---------|--------|
+| Hero section | 2 sentences | 3 sentences |
+| Each body section | 2 paragraphs | 3-5 paragraphs |
+| Data points per page | 2 | 5+ |
+| Competitor comparisons | 1 | 2-3 |
+| Use case examples | 1 | 2-3 |
+| Total page length | 100 lines | 150-250 lines |
+
+**What "substantial" means**:
+- Each paragraph must have 2-4 sentences
+- No paragraph should be a single sentence
+- Include specific numbers ("$79/mo for 30 appraisals" not "affordable pricing")
+- Include competitor context ("GoDaddy's GoValue gives one black-box number")
+- Include user context ("An investor scanning 50 words × 4 TLDs checks 200 names")
+- Include outcome context ("The result: data-driven decisions, not guesswork")
+
+**What "brief" looks like (DON'T DO THIS)**:
+```
+### Hero
+Know what's available. Know what it's worth. Own it first.
+```
+One sentence is not enough. Expand to 2-3 sentences with supporting context.
+
+### Step 5: SEO Requirements (MANDATORY)
+
+Every page MUST include optimized SEO metadata. This is not optional.
+
+#### Meta Title (50-60 characters)
+- Start with the primary keyword
+- Include the brand name at the end
+- Use separators: `|` or `—` (not `-` or `:`)
+- Examples:
+  - ✅ `Domain Appraisal Tool — 16-Dimension Value Estimator | Ceche`
+  - ✅ `Premium Domain Marketplace — Blind Listings, Pay to Reveal | Ceche`
+  - ❌ `Login` (too generic, no keyword)
+  - ❌ `Ceche Blog` (no topic keyword)
+
+#### Meta Description (150-160 characters)
+- Start with primary keyword
+- Include 1-2 secondary keywords
+- End with a benefit or CTA
+- Use active voice
+- Examples:
+  - ✅ `Search any domain for instant availability, WHOIS details, and a Premium/Mid/Low value rating. Then appraise it with the full 16-dimension engine.` (156 chars)
+  - ✅ `Ceche pricing: free appraisals daily, Premium Startup at $79/mo for 30 appraisals + scanner, Premium Enterprise at $129/mo for unlimited.` (154 chars)
+  - ❌ `Log in to your account` (no keyword, no value prop)
+
+#### H1 Tag
+- One per page
+- Must include or closely mirror the primary keyword
+- Should match or closely match the meta title
+
+#### H2/H3 Tags
+- Include secondary keywords naturally
+- Each section header should be keyword-rich but readable
+- Use question-form H2s where appropriate ("How does domain appraisal work?")
+
+#### Content Keywords
+- Primary keyword: mentioned 3-5 times in body text
+- Secondary keywords: mentioned 1-2 times each
+- LSI keywords: naturally woven into paragraphs
+- Avoid keyword stuffing — write for humans first
+
+#### Internal Linking (SEO Value)
+- Every page links to 2+ other pages
+- Anchor text should include keywords where natural
+- Link to high-value pages (pricing, appraisal, marketplace) from every page
 
 ### Step 6: Cross-Linking Rules
 
@@ -204,34 +296,58 @@ Content must comply with the platform's design rules (from `AGENTS.md`):
 
 ## Content Output Format
 
-When writing content for a page, output it in this format within the `.md` file:
+When writing content for a page, output it in this format within the `.md` file. Every section must be substantial — no single-sentence paragraphs.
 
 ```markdown
 # [Page Name]
 
 ## Meta
-- **Title**: [50-60 char meta title]
-- **Description**: [150-160 char meta description]
-- **Keywords**: [primary, secondary, tertiary keywords]
+- **Title**: [50-60 char meta title, primary keyword first, brand last]
+- **Description**: [150-160 char meta description, keyword + value prop + CTA]
+- **Keywords**: [primary keyword], [secondary keyword], [tertiary keyword], [LSI keyword]
 
 ## Content
 
-### [Section 1 H2]
-[Content for section 1]
+### [H1 — primary keyword included]
+[2-3 sentence hero with hook, value prop, and who it's for]
 
-### [Section 2 H2]
-[Content for section 2]
+### [H2 — secondary keyword]
+[3-5 paragraph section with concrete examples, data points, and competitor context]
 
-### [Section 3 H2]
-[Content for section 3]
+### [H2 — secondary keyword]
+[3-5 paragraph section with use case examples and outcomes]
+
+### [H2 — secondary keyword]
+[3-5 paragraph section with pricing, comparison, or trust signals]
 
 ## Links
-- [Link text](/path) — [description]
-- [Link text](/path) — [description]
+- [Link text](/path) — [1 sentence explaining why this link matters]
+- [Link text](/path) — [1 sentence explaining why this link matters]
+- [Link text](/path) — [1 sentence explaining why this link matters]
 
 ## Notes
-[Any implementation notes for the developer]
+- [Implementation notes for the developer]
 ```
+
+### Content Depth Rules
+
+1. **Every section must have 3-5 paragraphs** — no single-sentence sections
+2. **Every paragraph must have 2-4 sentences** — no one-liner paragraphs
+3. **Include 5+ data points per page** — numbers, percentages, comparisons
+4. **Include 2-3 competitor comparisons** — "GoDaddy does X; Ceche does Y"
+5. **Include 2-3 use case examples** — named personas, specific scenarios
+6. **Total page length: 150-250 lines** — this is the minimum for a real page
+
+### Legal Page Special Rules
+
+Legal pages (terms, privacy, cookies) must be written in **professional lawyer-ready format**:
+- Numbered sections with clear headings
+- Specific language for each feature (reveals, marketplace, subscriptions)
+- Defined terms section at the top
+- Effective date clearly stated
+- Contact information for questions
+- No casual language, no marketing tone
+- Cross-references to other legal pages
 
 ---
 
