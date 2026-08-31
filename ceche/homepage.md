@@ -124,3 +124,15 @@ The name you're looking for is probably already in our database. The question is
 - Lead with "search → decide → own" — it's the core user journey
 - Include NameBio market data where possible (144,700 sales, $185M in 2024)
 - Competitor context: "GoDaddy gives one number; Ceche shows 16 dimensions"
+
+### Section Layouts (unique, never repeated)
+- **Section A (Name Search)**: 3-column grid with icon boxes — Taken / Available / Appraise
+- **Section B (Who Ceche Is For)**: Horizontal persona rows — investor/founder/agency with stat counters (200+, 16, 4)
+- **Section C (Marketplace)**: Two-column split (3+2) — text left, pricing table right with CTA
+- **Section D (Try Your Luck)**: Numbered step flow with square boxes (1→2→3) and connectors, CTA at bottom
+- **Section E (Technical)**: 3-column grid — kept as-is (goroutines, encryption, caching)
+- **Section F (FAQ)**: Accordion — unique
+- **Section G (Dot-Matrix)**: Banner — unique
+- **Section H (CTA)**: Simple — unique
+
+All section layouts are distinct. No duplicate patterns across sections.
