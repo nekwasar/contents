@@ -1,29 +1,61 @@
 # Try Your Luck
 
-## Route
-`/marketplace/try-your-luck`
+## Meta
+- **Title**: Try Your Luck — Spin for a Premium Domain | Ceche
+- **Description**: Pick a TLD, spin three boxes, and reveal a premium domain locked exclusively for you. .com $79, .net $39, .io $29, .co $9 — or flat $19 for any TLD.
+- **Keywords**: try your luck domain, spin for domain, mystery domain, domain boxes, premium domain gamble, domain reveal game
 
-## Purpose
-Gamified domain discovery. Pick a TLD, spin 3 boxes, reveal a premium domain.
+## Content
 
-## Target Audience
-Adventurous buyers, users who want a surprise element.
+### The Best Domain You Didn't Know You Wanted
+Browsing takes time. Try Your Luck skips the browse: pick a TLD, pay, spin, and claim a premium domain — locked so no one else on the platform can buy it.
 
-## Key Features
-- TLD selection (.com $79, .net $39, .io $29, .co $9)
-- Flat rate option ($19, any TLD)
-- 3 closed boxes with spinning animation
-- Domain locked exclusively for buyer
-- Prompt to buy immediately after reveal
+### How It Works
 
-## Related Pages
-- `/marketplace` (standard marketplace)
-- `/pricing` (subscription tiers)
+**Step 1 — Pick your TLD**
 
-## Current Status
-Built — try-your-luck/page.tsx (194 lines). Full spin UI with TLD selector, boxes, animation.
+| Option | Price |
+|--------|-------|
+| .com | $79 |
+| .net | $39 |
+| .io | $29 |
+| .co | $9 |
+| Any TLD (flat) | $19 |
 
-## Content Needs
-- How the game works explanation
-- Pricing transparency
-- What happens after reveal
+**Step 2 — Spin and pick**
+Three closed boxes appear. Each one holds a unique premium domain — the stats behind them are real, and the reveal is instant.
+
+**Step 3 — Claim it**
+The domain you reveal is locked exclusively for you. No other user can purchase it through any means on the platform. You're prompted to register it immediately at your preferred registrar.
+
+### What's in the Boxes
+Every domain in a spin passes the premium bar:
+
+- Brandable structure — pronounceable, short, pattern-clean
+- Commercial relevance — keywords with real demand
+- Clean history — no spam baggage, no trademark flags
+
+The other two boxes are discarded. Those domains don't go back into circulation — they're simply gone.
+
+### The Lock, Explained
+When you reveal, the domain is reserved under your account for 5 minutes — enough time to complete registration at Dynadot, Namecheap, or Porkbun. This is the same anti-sniping mechanism used across the [marketplace](/marketplace), detailed in [how unmasking works](/marketplace/how-unmasking-works).
+
+### Is It Worth It?
+A .com spin at $79 is a fraction of what a verified premium .com trades for on the open market — NameBio's public record shows four-figure median sales on short brandable .coms year after year. You're paying for access to a vetted name, not a lottery ticket.
+
+### Pricing Rules
+- Prices are fixed per TLD — no auction, no bidding up
+- All spins are final (digital goods policy, see [terms](/legal/terms))
+- Revealed domains are never resold by Ceche
+
+## Links
+- [Standard marketplace](/marketplace) — browse instead of spin
+- [How unmasking works](/marketplace/how-unmasking-works) — the lock and reveal flow
+- [See pricing](/pricing) — full cost breakdown
+- [Terms](/legal/terms) — digital goods policy
+
+## Notes
+- Spin animation: three boxes, ~3s, then user picks — no server-side pre-determination visible
+- On pick: lock the domain (5-min TTL) and prompt immediate registration handoff
+- Emphasize "locked exclusively for you" — it's the core trust signal
+- Never show name hints on boxes before the pick
