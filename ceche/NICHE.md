@@ -4,7 +4,7 @@
 Domain name discovery, intelligence, and marketplace platform.
 
 ## What the Platform Does
-Ceche helps users find premium available domain names, shows full intelligence profiles (16-dimension appraisal), and sells the name via pay-to-reveal mechanics. The domain name IS the product. Intelligence proves value. Name is hidden until paid reveal.
+Ceche is a domain marketplace where premium names are bought and sold. Every listing shows full intelligence — estimated value, health score, CPC, brandability — but the name stays hidden until you pay to reveal it. The appraisal engine proves value. The search and scanner tools help you find names. Everything connects to the marketplace.
 
 ## Target Market
 Enterprise B2B — domain investors, startup founders, SEO agencies, brand managers.

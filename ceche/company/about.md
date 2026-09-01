@@ -1,34 +1,34 @@
 ---
-title: "About Ceche | Domain Intelligence Company | Ceche"
-description: "Learn about Ceche: our mission, team, data, and commitment to accurate domain valuations. Built for investors, founders, and agencies."
+title: "About Ceche | Domain Marketplace & Intelligence | Ceche"
+description: "Ceche is the domain marketplace where premium names are bought and sold. Full intelligence, blind listings, pay-to-reveal. Built for investors, founders, and agencies."
 ---
 # About Ceche
 
 ## Mission
 
-Ceche exists to bring transparency and data rigor to the domain name market. The domain aftermarket generates over $3 billion in annual transactions, yet most participants rely on intuition, anecdote, or opaque single-factor valuation tools. We believe that domain investors, startup founders, and SEO agencies deserve access to the same quality of market intelligence that institutional investors use for other asset classes. Our mission is to provide that intelligence through rigorous data science, transparent methodology, and tools that surface actionable insights rather than black-box estimates.
+Ceche is the domain marketplace where premium names are bought and sold. We combine intelligence with transaction — every listing shows full stats (estimated value, health score, CPC, brandability, keyword intent) but the name stays hidden until you pay to reveal it. No auction inflation. No sniping. Just data-driven decisions.
 
-The domain industry has a credibility problem. Too many valuation tools produce numbers without explaining how they were derived. Too many marketplace transactions are opaque. Too many investors make decisions based on gut instinct rather than data. Ceche was built to change that. Every valuation we produce is backed by a published methodology (the 16-Dimension Framework), a verifiable dataset (47.3 million confirmed transactions), and a measurable accuracy rate (84.7% within a 20% margin of error). We do not ask you to trust us; we ask you to verify our work.
+The domain aftermarket generates over $3 billion in annual transactions, yet most marketplaces are opaque, inflated by scrapers, and built on intuition rather than data. Ceche connects the intelligence of a research platform with the transaction mechanics of a marketplace. You evaluate the numbers first — estimated value, health score, CPC, brandability, TLD, and keyword intent — and the name only appears when you pay to reveal it.
 
-We publish our methodology because we believe transparency builds trust. We publish our accuracy reports because we believe accountability drives improvement. We publish our data sources because we believe users should understand where their information comes from. This is not how the domain industry has traditionally operated, but we believe it is how it should operate going forward.
+We publish our methodology because transparency builds trust. We publish our accuracy reports because accountability drives improvement. We publish our data sources because users should understand where their information comes from. This is not how the domain industry has traditionally operated, but we believe it is how it should operate going forward.
 
 ## What We Do
 
-Ceche provides domain name intelligence through a platform that combines valuation, market data, due diligence, and marketplace tools into a single integrated experience. Our core capabilities include:
+Ceche is a domain marketplace that combines intelligence with transaction. Our core product is the marketplace where premium domain names are bought and sold — backed by the data and tools that prove value before you commit.
 
-**Domain Valuation:** The 16-Dimension Framework evaluates domains across 16 weighted criteria spanning lexical analysis, technical authority, market dynamics, and brandability. Valuations are generated in seconds and are backed by a dataset of 47.3 million confirmed transactions.
+**Marketplace:** The Ceche marketplace connects domain buyers and sellers with transparent pricing, standardized commission structures (8-15%), and integrated due diligence tools. Every listing shows full intelligence — estimated value, health score, CPC, brandability — but the name stays hidden until you pay to reveal it.
+
+**Domain Valuation:** The 16-Dimension Framework evaluates domains across 16 weighted criteria spanning lexical analysis, technical authority, market dynamics, and brandability. Valuations are generated in seconds and backed by 47.3 million confirmed transactions.
 
 **Market Intelligence:** The Market Trends dashboard tracks transaction volume, median sale prices, buyer demand signals, and TLD performance across 2,847 extensions. Data is updated daily from ICANN zone files, public auction platforms, and proprietary transaction records.
 
-**SEO Analysis:** The SEO Scanner evaluates domain authority, backlink profiles, organic traffic history, and keyword rankings. The tool returns a composite SEO Score (0-100) designed specifically for domain acquisition decisions.
+**SEO Analysis:** The SEO Scanner evaluates domain authority, backlink profiles, organic traffic history, and keyword rankings. Returns a composite SEO Score (0-100) designed specifically for domain acquisition decisions.
 
-**Due Diligence:** Extended Insights provides comprehensive pre-acquisition reports covering valuation, backlinks, traffic, trademark conflicts, comparable sales, and buyer intent scoring. Reports are priced from $5 to $50 based on domain value.
+**Due Diligence:** Extended Insights provides comprehensive pre-acquisition reports covering valuation, backlinks, traffic, trademark conflicts, comparable sales, and buyer intent scoring.
 
 **Portfolio Management:** The Bulk Analyzer prices up to 10,000 domains in a single batch, returning individual valuations, priority scores, and recommended actions (sell, hold, or drop) for each domain.
 
 **Trademark Protection:** The Trademark Monitor continuously scans USPTO and WIPO databases for trademark conflicts, generating severity-scored alerts with recommended actions.
-
-**Marketplace:** The Ceche marketplace connects domain buyers and sellers with transparent pricing, standardized commission structures (8-15%), and integrated due diligence tools.
 
 ## Our Data
 
@@ -50,15 +50,17 @@ Our dataset includes 47.3 million confirmed domain transactions dating back to 2
 
 ## How We Differ
 
-**Transparency:** We publish our valuation methodology, data sources, and accuracy metrics. Competitors like GoDaddy GoValue and EstiBot use opaque methodologies that users cannot verify.
+**Marketplace-First Intelligence:** Unlike GoDaddy GoValue or EstiBot (which produce numbers without context), Ceche is a marketplace where you actually buy and sell domains — backed by the intelligence that proves value before you commit.
+
+**Transparency:** We publish our valuation methodology, data sources, and accuracy metrics. Competitors use opaque methodologies that users cannot verify.
 
 **Accuracy:** Our 16-Dimension Framework achieves 84.7% accuracy within a 20% margin of error, compared to 67.2% for GoValue and 58.9% for EstiBot on the same dataset.
 
 **Breadth:** We track 2,847 TLDs, aggregate data from 420+ registrars, and maintain 47.3 million transaction records. Single-platform tools like Sedo or Afternic only see their own transaction data.
 
-**Integration:** We combine valuation, market data, SEO analysis, trademark screening, and marketplace functions in a single platform. Users typically need 3-5 separate tools to accomplish what Ceche provides in one.
+**Integration:** We combine marketplace, valuation, market data, SEO analysis, trademark screening, and portfolio tools in a single platform. Users typically need 3-5 separate tools to accomplish what Ceche provides in one.
 
-**Actionability:** Every tool on Ceche produces not just data but recommended actions. The Bulk Analyzer does not just price domains; it recommends which to sell, hold, or drop. The Trademark Monitor does not just flag conflicts; it classifies severity and recommends next steps.
+**Actionability:** Every tool on Ceche produces not just data but recommended actions. The marketplace doesn't just list domains — it connects you to buy them. The appraisal doesn't just produce a number — it tells you what to do with that number.
 
 ## Our Team
 

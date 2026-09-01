@@ -1,17 +1,19 @@
 # Homepage
 
 ## Meta
-- **Title**: Ceche — Find Premium Available Domains Before Anyone Else
-- **Description**: Search any domain for availability, get a 16-dimension appraisal, and buy premium names through a pay-to-reveal marketplace. Start with 3 free appraisals daily.
-- **Keywords**: premium domains, domain appraisal, available domains, domain marketplace, domain intelligence, buy domains, domain search, domain value estimator
+- **Title**: Ceche — Buy and Sell Premium Domain Names | Marketplace + Intelligence
+- **Description**: The domain marketplace where premium names are bought and sold. Full intelligence stats, blind listings, pay-to-reveal mechanics. Buy verified premium domains with confidence.
+- **Keywords**: premium domain marketplace, buy premium domains, domain marketplace, sell domains, domain intelligence, pay to reveal, blind listing domain
 
 ## Content
 
-### Know What's Available. Know What It's Worth. Own It First.
+### Premium Domain Names, Bought and Sold With Intelligence
 
-Every great domain starts with a single fact: is it available? Ceche answers that question in seconds — and then goes deeper. Search any domain and get an instant availability check, a clear Premium/Mid/Low rating, and a path to a full 16-dimension appraisal. No signup required for the first check. No guesswork about what comes next.
+Ceche is the domain marketplace where premium names are bought and sold. Every listing shows full intelligence — estimated value, health score, CPC, brandability, and keyword intent — but the name stays hidden until you pay to reveal it. No auction inflation. No sniping. Just data-driven decisions.
 
-The domain name market moves fast. Premium .com names register for $12 and sell for $1,000 to $100,000+. The difference between those numbers is information — and Ceche is where that information lives.
+The domain aftermarket generates over $3 billion in annual transactions, yet most marketplaces are opaque, inflated by scrapers, and built on intuition rather than data. Ceche connects intelligence with transaction: you evaluate the numbers first, and the name appears only when the stats justify it.
+
+This is how Sedo and Afternic could work if they removed the visibility premium.
 
 ### How Name Search Works
 
