@@ -29,7 +29,7 @@ All API endpoints mirror the functionality available through the Ceche web inter
 
 There are no hidden endpoints or undocumented features.
 
-The API documentation is available at docs.ceche.com and includes interactive examples for every endpoint.
+The API documentation is available at docs.ceche.net and includes interactive examples for every endpoint.
 
 With copy-pasteable request code in cURL, Python, JavaScript, and Ruby.
 

@@ -35,9 +35,9 @@ For purposes of this Privacy Policy, the following terms shall have the meanings
 
 **Ceche, Inc.**
 Registered Agent: [Registered Agent Name and Address]
-Email: privacy@ceche.com
+Email: privacy@ceche.net
 
-2.2 If you are located in the EEA, UK, or Switzerland, you may contact our Data Protection Officer at dpo@ceche.com.
+2.2 If you are located in the EEA, UK, or Switzerland, you may contact our Data Protection Officer at dpo@ceche.net.
 
 ## Personal Data We Collect
 
@@ -150,7 +150,7 @@ Email: privacy@ceche.com
 
 9.8 **Right to Lodge a Complaint.** If you are located in the EEA, you have the right to lodge a complaint with a supervisory authority in the EEA member state of your residence, place of work, or place of the alleged infringement.
 
-9.9 **Exercising Your Rights.** To exercise any of these rights, contact us at privacy@ceche.com or through the [Contact](/resources/contact) page. We will respond to your request within 30 days. If we need additional time to process your request, we will notify you of the extension and the reasons for the delay.
+9.9 **Exercising Your Rights.** To exercise any of these rights, contact us at privacy@ceche.net or through the [Contact](/resources/contact) page. We will respond to your request within 30 days. If we need additional time to process your request, we will notify you of the extension and the reasons for the delay.
 
 ## International Data Transfers
 
@@ -174,7 +174,7 @@ Email: privacy@ceche.com
 
 (d) **Right to Non-Discrimination:** We will not discriminate against you for exercising your CCPA rights.
 
-11.2 To exercise your CCPA rights, contact us at privacy@ceche.com. We will verify your identity before processing your request.
+11.2 To exercise your CCPA rights, contact us at privacy@ceche.net. We will verify your identity before processing your request.
 
 ## Children's Privacy
 
@@ -194,9 +194,9 @@ Email: privacy@ceche.com
 
 For questions about this Privacy Policy, or to exercise your data rights, contact us at:
 
-**Email:** privacy@ceche.com
+**Email:** privacy@ceche.net
 **Mail:** Ceche, Inc., [Registered Agent Address]
-**Data Protection Officer:** dpo@ceche.com
+**Data Protection Officer:** dpo@ceche.net
 **Contact Page:** [/resources/contact](/resources/contact)
 
 For our Terms of Service, see [Terms of Service](/legal/terms). For our Cookie Policy, see [Cookie Policy](/legal/cookies).

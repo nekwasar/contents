@@ -142,7 +142,7 @@ Data normalization adjusts for registrar-level promotional pricing, currency con
 
 ## Getting Started
 
-1. Create a free account at [ceche.com](/)
+1. Create a free account at [ceche.net](/)
 2. Navigate to Tools > Domain Database
 3. Search by TLD, keyword, price range, or growth rate
 4. Review registration statistics, pricing data, and trends

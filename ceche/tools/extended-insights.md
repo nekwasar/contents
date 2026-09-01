@@ -132,7 +132,7 @@ Reports are purchased individually or in bulk. Premium Enterprise subscribers ca
 
 ## Getting Started
 
-1. Create a free account at [ceche.com](/)
+1. Create a free account at [ceche.net](/)
 2. Navigate to Tools > Extended Insights
 3. Enter a domain name
 4. Review the pricing and confirm purchase

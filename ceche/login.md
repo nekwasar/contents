@@ -199,7 +199,7 @@ Ceche's password reset flow sends a reset link to your registered email address,
 
 The reset email typically arrives within 30 seconds, though some email providers may delay delivery by 2-5 minutes.
 
-If you do not receive the reset email, check your spam folder and ensure that noreply@ceche.com is whitelisted.
+If you do not receive the reset email, check your spam folder and ensure that noreply@ceche.net is whitelisted.
 
 You can also verify your email address by checking the account settings after logging in with an alternative method.
 
@@ -213,7 +213,7 @@ If you are locked out due to too many failed login attempts, Ceche enforces a pr
 
 15 failed attempts trigger a 2-hour lockout with an email notification.
 
-If you are locked out and need immediate access, contact support@ceche.com from your registered email address.
+If you are locked out and need immediate access, contact support@ceche.net from your registered email address.
 
 Enterprise users can also contact their dedicated account manager for expedited lockout resolution.
 
@@ -231,7 +231,7 @@ Browser-related login issues are rare but can occur with outdated browser versio
 
 Ceche supports the two most recent versions of Chrome, Firefox, Safari, and Edge.
 
-If you are experiencing login issues, try disabling browser extensions temporarily, clearing your browser cache and cookies for ceche.com, or trying a different browser.
+If you are experiencing login issues, try disabling browser extensions temporarily, clearing your browser cache and cookies for ceche.net, or trying a different browser.
 
 The login page includes a browser compatibility check that displays a warning if your browser version is not supported.
 

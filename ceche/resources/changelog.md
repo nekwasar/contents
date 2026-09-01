@@ -101,7 +101,7 @@ The following features are in development and expected to ship within the next 6
 
 Go to Account Settings > Notifications > Changelog. Select your preferred delivery frequency: Instant (email within 1 hour of release), Daily Digest (summary at 9:00 AM ET), or Weekly Digest (summary every Monday at 9:00 AM ET). You can also follow the Ceche changelog RSS feed or the @CecheUpdates account on X.
 
-For questions about any update, contact support@ceche.com or use the live chat during business hours. Premium subscribers can also reach the support team through the private Slack channel for immediate assistance.
+For questions about any update, contact support@ceche.net or use the live chat during business hours. Premium subscribers can also reach the support team through the private Slack channel for immediate assistance.
 
 ---
 
@@ -115,7 +115,7 @@ For questions about any update, contact support@ceche.com or use the live chat d
 
 **Infrastructure:** Changes to performance, reliability, or security that do not affect user-facing functionality. Infrastructure updates are important for maintaining our 99.97% uptime SLA.
 
-Each changelog entry includes the affected tool, the impact level, and a link to updated documentation. If you have questions about any update, contact support@ceche.com.
+Each changelog entry includes the affected tool, the impact level, and a link to updated documentation. If you have questions about any update, contact support@ceche.net.
 
 ---
 

@@ -135,7 +135,7 @@ Compensation: $90,000 - $130,000 + equity + benefits.
 
 ## Contact
 
-For questions about open roles or the hiring process, email careers@ceche.com. For general inquiries, use the [Contact](/resources/contact) page.
+For questions about open roles or the hiring process, email careers@ceche.net. For general inquiries, use the [Contact](/resources/contact) page.
 
 To learn more about Ceche, visit [About Ceche](/company/about). For a complete view of Ceche resources, visit the [Resources Hub](/resources/index).
 

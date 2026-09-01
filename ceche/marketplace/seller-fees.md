@@ -158,7 +158,7 @@ Standard listings are active for 90 days. If the domain does not sell, you can r
 
 ## Getting Started
 
-Create a [free Ceche account](/signup) and navigate to the seller dashboard. List your first domain in under 5 minutes. For questions about pricing, eligibility, or fees, contact seller support at sellers@ceche.com.
+Create a [free Ceche account](/signup) and navigate to the seller dashboard. List your first domain in under 5 minutes. For questions about pricing, eligibility, or fees, contact seller support at sellers@ceche.net.
 
 ## Related Pages
 

@@ -143,7 +143,7 @@ For domains where the scanner returns limited data, we recommend using the [Exte
 
 ## Getting Started
 
-1. Create a free account at [ceche.com](/)
+1. Create a free account at [ceche.net](/)
 2. Navigate to Tools > SEO Scanner
 3. Enter a domain name in the input field
 4. Review the results across all six sections

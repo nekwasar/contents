@@ -35,7 +35,7 @@ The bulk scanner is available on Premium Enterprise ($129/month) and includes ex
 
 The Ceche REST API provides programmatic access to domain search, valuation, marketplace listings, and transaction history. With 10,000 calls per day, agencies can build custom workflows: automated domain monitoring, client-specific alert systems, and integrated reporting dashboards.
 
-The API is documented at developers.ceche.com and supports JSON responses. Common endpoints include:
+The API is documented at developers.ceche.net and supports JSON responses. Common endpoints include:
 
 - `GET /domains/search` — Search marketplace listings by criteria
 - `POST /domains/appraise` — Batch valuations for up to 100 domains per call

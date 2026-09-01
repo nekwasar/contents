@@ -139,7 +139,7 @@ Before submitting, verify your domain passes these quick checks:
 
 ## Getting Started as a Seller
 
-Create a [free Ceche account](/signup), navigate to the seller dashboard, and submit your first domain. The entire listing process takes under 5 minutes. For questions about pricing or eligibility, contact seller support at sellers@ceche.com.
+Create a [free Ceche account](/signup), navigate to the seller dashboard, and submit your first domain. The entire listing process takes under 5 minutes. For questions about pricing or eligibility, contact seller support at sellers@ceche.net.
 
 ### Seller Onboarding Timeline
 

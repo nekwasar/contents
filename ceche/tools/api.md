@@ -228,7 +228,7 @@ Community-maintained SDKs are available for PHP, Java, and C#. Community SDKs ar
 
 ## Getting Started
 
-1. Create a free account at [ceche.com](/)
+1. Create a free account at [ceche.net](/)
 2. Navigate to Account Settings > API Keys
 3. Generate your API key
 4. Review the endpoint documentation above

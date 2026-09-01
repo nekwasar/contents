@@ -15,7 +15,7 @@ For purposes of this Cookie Policy, the following terms shall have the meanings 
 
 1.2 **"Similar Technologies"** means technologies that perform functions similar to Cookies, including web beacons, pixel tags, local storage, session storage, and device fingerprinting.
 
-1.3 **"First-Party Cookies"** means Cookies placed by Ceche when you access the Service from the ceche.com domain.
+1.3 **"First-Party Cookies"** means Cookies placed by Ceche when you access the Service from the ceche.net domain.
 
 1.4 **"Third-Party Cookies"** means Cookies placed by third-party services integrated into the Service, such as analytics providers, advertising partners, and payment processors.
 
@@ -156,6 +156,6 @@ Marketing Cookies are used to deliver advertisements relevant to your interests 
 
 ## Contact
 
-For questions about this Cookie Policy, contact us at privacy@ceche.com or through the [Contact](/resources/contact) page.
+For questions about this Cookie Policy, contact us at privacy@ceche.net or through the [Contact](/resources/contact) page.
 
 For our Terms of Service, see [Terms of Service](/legal/terms). For our Privacy Policy, see [Privacy Policy](/legal/privacy).

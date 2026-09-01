@@ -16,16 +16,16 @@ If you need to contact us, use the channel that best matches your inquiry type. 
 
 ### Email Support
 
-**General Support:** support@ceche.com
+**General Support:** support@ceche.net
 Use this address for tool troubleshooting, account issues, billing questions, and general product inquiries. Response time: 4 hours for Premium subscribers, 24 hours for free accounts. Include your account email, the tool you are using, and a description of the issue. Attach screenshots where relevant to help our team diagnose the issue quickly.
 
-**Sales Inquiries:** sales@ceche.com
+**Sales Inquiries:** sales@ceche.net
 Use this address for Premium plan questions, enterprise pricing, custom integrations, and bulk licensing. Our sales team conducts consultations via video call or phone. Response time: 4 business hours. Sales consultations are available Monday-Friday, 10:00 AM - 5:00 PM ET. We offer a complimentary 30-minute consultation for prospective Premium subscribers.
 
-**Partnership Inquiries:** partners@ceche.com
+**Partnership Inquiries:** partners@ceche.net
 Use this address for integration partnerships, content collaborations, affiliate program applications, and data licensing. We respond to partnership inquiries within 3 business days. We currently have active partnerships with 24 domain industry companies and are selectively expanding our partnership network.
 
-**Legal Inquiries:** legal@ceche.com
+**Legal Inquiries:** legal@ceche.net
 Use this address for legal questions related to the [Terms of Service](/legal/terms), [Privacy Policy](/legal/privacy), trademark disputes, or other legal matters. Legal inquiries are reviewed by our legal team and responded to within 5 business days. For urgent legal matters, include "URGENT" in the subject line.
 
 ### Live Chat
@@ -71,7 +71,7 @@ All response times are measured during business hours (9:00 AM - 6:00 PM ET, Mon
 
 ## Common Questions
 
-**How do I reset my password?** Click "Forgot Password" on the login page. You will receive a reset link within 2 minutes. If you do not receive the email, check your spam folder and add support@ceche.com to your contacts. If you still do not receive the link, contact support@ceche.com for manual reset assistance.
+**How do I reset my password?** Click "Forgot Password" on the login page. You will receive a reset link within 2 minutes. If you do not receive the email, check your spam folder and add support@ceche.net to your contacts. If you still do not receive the link, contact support@ceche.net for manual reset assistance.
 
 **How do I upgrade my plan?** Go to Account Settings > Subscription > Change Plan. Upgrades take effect immediately. Downgrades take effect at the end of your current billing cycle. There are no downgrade fees, and you retain access to premium features until your current billing period ends.
 
@@ -79,7 +79,7 @@ All response times are measured during business hours (9:00 AM - 6:00 PM ET, Mon
 
 **How do I access the API?** API access is available to Premium Enterprise subscribers. Go to Account Settings > API Keys to generate your API key. Full documentation is available in the [API](/tools/api) resource. SDKs are available for Python, JavaScript/Node.js, Go, and Ruby.
 
-**How do I request a feature?** Use the contact form below or email support@ceche.com with "Feature Request" in the subject line. We prioritize features based on user demand, and we notify requesters when their requested feature ships. Our public [Changelog](/resources/changelog) documents all feature releases.
+**How do I request a feature?** Use the contact form below or email support@ceche.net with "Feature Request" in the subject line. We prioritize features based on user demand, and we notify requesters when their requested feature ships. Our public [Changelog](/resources/changelog) documents all feature releases.
 
 **How do I export my data?** Go to Account Settings > Data Export. You can export your domain lists, valuation history, and transaction records as CSV files. Premium subscribers can also export via the API. Data exports are generated within 24 hours and delivered via email.
 
@@ -87,7 +87,7 @@ All response times are measured during business hours (9:00 AM - 6:00 PM ET, Mon
 
 For general inquiries, use the contact form on the Ceche website. Provide your name, email address, inquiry type (Support, Sales, Partnership, or Other), and a description of your inquiry. Fields marked with an asterisk are required. We respond to form submissions within the SLA for your account tier.
 
-For urgent issues, email support@ceche.com directly rather than using the contact form. Emails are monitored more frequently than form submissions during business hours. Form submissions are typically processed within 2 hours during business hours; emails within 1 hour for Premium subscribers.
+For urgent issues, email support@ceche.net directly rather than using the contact form. Emails are monitored more frequently than form submissions during business hours. Form submissions are typically processed within 2 hours during business hours; emails within 1 hour for Premium subscribers.
 
 ## Office Location
 
@@ -132,7 +132,7 @@ We publish these metrics quarterly in the [Changelog](/resources/changelog) and 
 
 ## Emergency Contact
 
-For critical system issues affecting your business operations (service outage, data loss, security incident), email emergency@ceche.com. This address is monitored 24/7 and is reserved for issues that require immediate attention. For non-urgent issues, please use the standard support channels documented above.
+For critical system issues affecting your business operations (service outage, data loss, security incident), email emergency@ceche.net. This address is monitored 24/7 and is reserved for issues that require immediate attention. For non-urgent issues, please use the standard support channels documented above.
 
 Emergency support is available to all users, but Premium Enterprise subscribers receive priority response (15 minutes) compared to other tiers (1 hour).
 
@@ -140,13 +140,13 @@ Emergency support is available to all users, but Premium Enterprise subscribers 
 
 ## Frequently Asked Questions
 
-**What is the fastest way to get help?** For quick questions, use live chat during business hours (average wait: 2 minutes for Premium). For complex issues, email support@ceche.com with detailed information about the problem. For urgent issues, use the emergency contact.
+**What is the fastest way to get help?** For quick questions, use live chat during business hours (average wait: 2 minutes for Premium). For complex issues, email support@ceche.net with detailed information about the problem. For urgent issues, use the emergency contact.
 
-**Can I schedule a demo?** Yes. Contact sales@ceche.com or use the scheduling link in your account dashboard. Demos are available for prospective Premium subscribers and enterprise evaluators. Demos last 30 minutes and include a live walkthrough of relevant Ceche tools.
+**Can I schedule a demo?** Yes. Contact sales@ceche.net or use the scheduling link in your account dashboard. Demos are available for prospective Premium subscribers and enterprise evaluators. Demos last 30 minutes and include a live walkthrough of relevant Ceche tools.
 
 **Do you offer phone support?** Phone support is available for Premium Enterprise subscribers through their dedicated account manager. Other tiers receive support via email, live chat, and scheduled video calls.
 
-**How do I provide feedback?** Use the in-app feedback form (accessible from the dashboard), email support@ceche.com, or contact your account manager (Enterprise). We review all feedback within 5 business days and prioritize feature requests based on user demand.
+**How do I provide feedback?** Use the in-app feedback form (accessible from the dashboard), email support@ceche.net, or contact your account manager (Enterprise). We review all feedback within 5 business days and prioritize feature requests based on user demand.
 
 **Is support available in languages other than English?** Currently, support is available in English only. We are evaluating multilingual support for 2027 based on user demand.
 
