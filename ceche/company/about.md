@@ -117,7 +117,7 @@ Our content reaches domain industry professionals through our blog (127% year-ov
 
 ## Contact
 
-For general inquiries, contact us through the [Contact](/resources/contact) page. For sales inquiries, email sales@ceche.net. For partnership opportunities, email partners@ceche.net. For career opportunities, visit [Careers at Ceche](/company/careers).
+For general inquiries, contact us through the [Contact](/resources/contact) page. For sales inquiries, email sales@ceche.net. For partnership opportunities, email partners@ceche.net.
 
 For our full terms and policies, see [Terms of Service](/legal/terms), [Privacy Policy](/legal/privacy), and [Cookie Policy](/legal/cookies).
 

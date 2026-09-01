@@ -16,7 +16,6 @@ Partners, press, potential employees.
 - Press mentions
 
 ## Related Pages
-- `/company/careers` (join us)
 - `/resources/contact` (get in touch)
 
 ## Current Status
